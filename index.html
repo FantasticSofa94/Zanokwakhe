@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zanokwakhe projects & services - Construction & Web Development</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="script" href="script.js">
+
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar shadow-lg">
+        <div class="container flex-row justify-between" style="padding-top: 1rem; padding-bottom: 1rem;">
+            <a href="#" class="navbar-logo">Zanokwakhe projects & services</a>
+            <!-- Desktop Menu -->
+            <div class="md-flex space-x-6">
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#contact" class="cta-button">Get a Quote</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="mobile-menu-toggle md-flex" style="display: block;">
+                <svg class="w-6 h-6" fill="none" stroke="#e2e8f0" viewBox="0 0 24 24"
+                 xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7">
+
+                    </path>
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu hidden md-flex" style="display: none;
+         box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06); padding-bottom: 1rem;">
+            <a href="#services" class="mobile-menu-link">Services</a>
+            <a href="#about" class="mobile-menu-link">About Us</a>
+            <a href="#contact" class="mobile-menu-link">Get a Quote</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section with Carousel -->
+        <section class="hero-section">
+            <div id="hero-carousel">
+                <!-- Image 1: Construction -->
+                <div class="hero-image active" style="background-image: url('https://placehold.co/1920x1080/0e7490/ffffff?text=Construction+Project');">
+                    <div class="hero-overlay">
+                        <h1 class="hero-title">Building the Future, from the Ground Up</h1>
+                        <p class="hero-subtitle">Expert construction services for residential and commercial projects.
+
+                        </p>
+                        <a href="#services" class="hero-cta">Explore Construction</a>
+                    </div>
+                </div>
+                <!-- Image 2: Web Development -->
+                <div class="hero-image" style="background-image: url('https://placehold.co/1920x1080/1e40af/ffffff?text=Web+Development+Project');">
+                    <div class="hero-overlay">
+                        <h1 class="hero-title">Crafting Digital Experiences That Connect</h1>
+                        <p class="hero-subtitle">Modern web development and design solutions for your online presence.</p>
+                        <a href="#services" class="hero-cta">Explore Web Dev</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-dots">
+                <button class="carousel-dot active" data-index="0"></button>
+                <button class="carousel-dot" data-index="1"></button>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section-padding services-section">
+            <div class="container">
+                <h2 class="text-3xl font-bold" style="text-align: center; margin-bottom: 1rem; color: #ffffff;">Our Services</h2>
+                <p class="text-lg" style="text-align: center; color: #a0aec0; margin-bottom: 3rem; max-width: 48rem; margin-left: auto; margin-right: auto;">
+                    We offer a unique blend of physical and digital solutions, providing expert services in both construction and web development.
+                </p>
+                <div class="service-cards">
+                    <!-- Construction Services Card -->
+                    <div class="service-card hover-shadow">
+                        <div class="flex-row" style="margin-bottom: 1.5rem;">
+                            <span class="service-icon" role="img" aria-label="Construction">🏗️</span>
+                            <h3 class="service-title">Construction & Remodeling</h3>
+                        </div>
+                        <p style="color: #e2e8f0; margin-bottom: 1.5rem; flex-grow: 1;">
+                            From new builds to custom renovations, our team delivers high-quality craftsmanship and project management. We handle all phases of construction to bring your vision to life.
+                        </p>
+                        <ul style="list-style-type: disc; padding-left: 1rem; color: #e2e8f0; margin-bottom: 1.5rem;">
+                            <li>Residential & Commercial Construction</li>
+                            <li>Home Additions & Remodeling</li>
+                            <li>Interior Design & Finishing</li>
+                        </ul>
+                        <a href="#contact" class="cta-button" style="padding: 0.5rem 1.5rem; align-self: flex-start; margin-top: auto;">Get a Construction Quote</a>
+                    </div>
+                    <!-- Web Development Services Card -->
+                    <div class="service-card hover-shadow">
+                        <div class="flex-row" style="margin-bottom: 1.5rem;">
+                            <span class="service-icon" role="img" aria-label="Web Development">💻</span>
+                            <h3 class="service-title">Web Design & Development</h3>
+                        </div>
+                        <p style="color: #e2e8f0; margin-bottom: 1.5rem; flex-grow: 1;">
+                            We create stunning, user-friendly websites that are optimized for performance and conversion. Our digital solutions are built to help your business grow online.
+                        </p>
+                        <ul style="list-style-type: disc; padding-left: 1rem; color: #e2e8f0; margin-bottom: 1.5rem;">
+                            <li>Custom Website Design</li>
+                            <li>E-commerce Solutions</li>
+                            <li>Search Engine Optimization (SEO)</li>
+                        </ul>
+                        <a href="#contact" class="cta-button" style="padding: 0.5rem 1.5rem; align-self: flex-start; margin-top: auto;">Start a Web Project</a>
+                    </div>
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="section-padding about-section">
+            <div class="container" style="max-width: 64rem;">
+                <h2 class="text-3xl font-bold" style="text-align: center; margin-bottom: 1rem; color: #ffffff;">Our Unique Story</h2>
+                <p class="text-lg" style="text-align: center; color: #a0aec0; margin-bottom: 2rem;">
+                    We believe in building for the future, whether that's a physical structure or a digital one.
+                </p>
+                <div class="about-content">
+                    <img src="company-logo.PNG" alt="Team Photo" class="about-image">
+                    <div style="color: #a0aec0; flex: 1;">
+                        <p style="margin-bottom: 1rem;">
+                            Zanokwakhe Projects & Services was founded on a simple principle: that the same dedication to quality, planning, and execution required to build a physical structure should also apply to the digital world. Our founders, a seasoned contractor and a skilled web developer, saw an opportunity to bring these two worlds together.
+                        </p>
+                        <p style="margin-bottom: 1rem;">
+                            Today, we serve clients who value a partner that understands the holistic nature of their business. Whether you need a new office built or a new website to promote it, we are the only team you'll need.
+                        </p>
+                        <a href="#contact" class="cta-button" style="display: inline-block; margin-top: 1rem; padding: 0.5rem 1.5rem;">Meet the Team</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding contact-section">
+            <div class="container" style="max-width: 42rem;">
+                <h2 class="text-3xl font-bold" style="text-align: center; margin-bottom: 1rem; color: #ffffff;">Let's Build Something Together</h2>
+                <p class="text-lg" style="text-align: center; color: #a0aec0; margin-bottom: 3rem;">
+                    Whether it's a new home, a new website, or both, we're ready to help. Fill out the form below to get started.
+                </p>
+                <form class="contact-form">
+                    <div>
+                        <label for="name" class="form-label">Full Name</label>
+                        <input type="text" id="name" name="name" class="form-input">
+                    </div>
+                    <div>
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-input">
+                    </div>
+                    <div>
+                        <label for="service-type" class="form-label">I am interested in...</label>
+                        <select id="service-type" name="service-type" class="form-select">
+                            <option value="both">Both Construction & Web Development</option>
+                            <option value="construction">Construction Only</option>
+                            <option value="web-dev">Web Development Only</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="message" class="form-label">Tell us about your project</label>
+                        <textarea id="message" name="message" rows="4" class="form-textarea"></textarea>
+                    </div>
+                    <button type="submit" class="form-button">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 Hybrid Solutions Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
